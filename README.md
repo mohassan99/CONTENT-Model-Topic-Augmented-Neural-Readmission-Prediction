@@ -2,7 +2,7 @@
 
 Replication of *"Predicting Hospital Readmission via the CONTENT Model"* — a neural architecture that combines unsupervised topic modeling over clinical codes with a supervised neural readmission predictor.
 
-**[View Report](https://drive.google.com/file/d/1hX2QyVxhvNhv2a6NBBokdmYuMqLfozzb/view?usp=drivesdk)** · Part of the [DL4Health](https://github.com/mohassan99/DL4Health) project series.
+**[View Report](https://drive.google.com/file/d/1hX2QyVxhvNhv2a6NBBokdmYuMqLfozzb/view?usp=drivesdk)** (the written replication report is the deliverable for this project)
 
 Co-authored with Ashwani Singh.
 
