@@ -2,9 +2,7 @@
 
 Replication of *"Predicting Hospital Readmission via the CONTENT Model"* — a neural architecture that combines unsupervised topic modeling over clinical codes with a supervised neural readmission predictor.
 
-**[View Report](https://drive.google.com/file/d/1hX2QyVxhvNhv2a6NBBokdmYuMqLfozzb/view?usp=drivesdk)** (the written replication report is the deliverable for this project)
-
-Co-authored with Ashwani Singh.
+Co-authored with Ashwani Singh. The written replication report is available on request.
 
 ---
 
@@ -41,9 +39,7 @@ CONTENT addresses a core limitation of standard EHR prediction models: diagnosis
 | **Claims-based predictive modeling** | Two-stage approach (unsupervised feature learning → supervised prediction) is a general pattern for any claims ML task |
 | **Cross-plan model portability** | Topic normalization reduces sensitivity to plan-specific coding patterns — important for models that must generalize across Medicaid, Medicare, and Commercial lines |
 
-This is the most architecturally advanced project in this portfolio — it combines RETAIN-style sequential modeling concepts, topic modeling (from EM/LDA foundations), and neural prediction in a single framework.
-
 ---
 
 ## Skills demonstrated
-`PyTorch` · `Topic Modeling` · `Unsupervised Pretraining` · `Representation Learning` · `Readmission Prediction` · `EHR Data` · `ICD Coding` · `Feature Engineering` · `Clinical NLP concepts` · `Paper Replication` · `Model Validation`
+`PyTorch` · `Topic Modeling` · `Unsupervised Pretraining` · `Representation Learning` · `Readmission Prediction` · `EHR Data` · `ICD Coding` · `Feature Engineering` · `Paper Replication`
